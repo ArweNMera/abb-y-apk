@@ -1,0 +1,8 @@
+Nombre del alumno: Ulises Yerko
+Código/alumnoID: 71470810
+Correo Google para testing: kamila123@gmail.com/ulisesyerko1707@gmail.com
+Nombre del proyecto: Panadería / Microfinanciera
+Package name (applicationId): com.company.appdelicia
+version: 1.0.0+1
+Tipo de entrega: AAB / APK
+Fecha: 18/11/2025
